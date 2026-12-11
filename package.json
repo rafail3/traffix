@@ -14,13 +14,13 @@
     "@capacitor/app": "^8.1.2",
     "@capacitor/core": "^8.6.3",
     "@phosphor-icons/react": "^2.1.10",
-    "better-auth": "^1.7.28",
-    "next": "16.4.6",
+    "better-auth": "^1.7.30",
+    "next": "16.5.1",
     "pg": "^8.23.1",
     "qrcode": "^1.5.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "simple-icons": "^16.38.1"
+    "simple-icons": "^16.40.0"
   },
   "devDependencies": {
     "@capacitor/cli": "^8.6.3",
